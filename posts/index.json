@@ -1,0 +1,16 @@
+[
+  {
+    "file": "hello-world.md",
+    "title": "Hello World",
+    "date": "2026-06-27",
+    "tags": ["소개", "블로그"],
+    "summary": "첫 번째 블로그 포스트입니다."
+  },
+  {
+    "file": "markdown-guide.md",
+    "title": "마크다운 작성 가이드",
+    "date": "2026-06-26",
+    "tags": ["가이드", "마크다운"],
+    "summary": "블로그 글 작성에 필요한 마크다운 문법을 정리합니다."
+  }
+]

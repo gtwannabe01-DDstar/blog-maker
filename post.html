@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Post</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Blog</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="테마 전환">
+        <span class="icon-sun">&#9728;</span>
+        <span class="icon-moon">&#9790;</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="post">
+      <div class="post-meta" id="postMeta"></div>
+      <div class="post-toc" id="postToc"></div>
+      <div class="post-content" id="postContent"></div>
+    </article>
+    <a href="index.html" class="back-link">&larr; 목록으로</a>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Blog. Built with Markdown.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="posts/index.js"></script>
+  <script src="js/post.js"></script>
+</body>
+</html>

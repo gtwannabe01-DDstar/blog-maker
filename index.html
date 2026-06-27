@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Blog</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="테마 전환">
+        <span class="icon-sun">&#9728;</span>
+        <span class="icon-moon">&#9790;</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Welcome to My Blog</h1>
+      <p>생각과 기록을 나누는 공간</p>
+    </section>
+
+    <div class="tags-filter" id="tagsFilter"></div>
+    <div class="post-list" id="postList"></div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Blog. Built with Markdown.</p>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="posts/index.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
